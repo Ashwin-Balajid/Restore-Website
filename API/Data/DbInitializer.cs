@@ -16,6 +16,11 @@ public class DbInitializer
         SeedData(context);
     }
 
+    internal static async Task InitDb(StoreContext context)
+    {
+        throw new NotImplementedException();
+    }
+
     private static void SeedData(StoreContext context)
     {
         context.Database.Migrate();
